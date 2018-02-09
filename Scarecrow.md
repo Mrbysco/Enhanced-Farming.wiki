@@ -1,0 +1,1 @@
+The Scarecrow scares the animals in a 5 block radius (5 blocks to each side making it 11x11 if you count the middle)
