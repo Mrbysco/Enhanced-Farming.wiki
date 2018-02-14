@@ -2,5 +2,6 @@
 * [[Trees|Trees]]
 * [[Crops|Crops]]
 * [[Rakes|Rakes]]
+* [[In-world Crafting|In-world-Crafting]]
 * [[Scarecrow|Scarecrow]]
 * [[Configuration Options|Configuration-Options]]
