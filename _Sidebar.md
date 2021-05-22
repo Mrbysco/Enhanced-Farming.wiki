@@ -7,7 +7,7 @@
   <li>[[Scarecrow|Scarecrow]]</li>
   <li>[[Config Options|Configurations]]
   <ul>
-    <li>[[1.12 config|1.12.config]]</li>
-    <li>[[1.16 config|1.16.config]]</li>
+    <li>[[1.12 config|1.12-config]]</li>
+    <li>[[1.16 config|1.16-config]]</li>
   </ul></li>
 </ul>
